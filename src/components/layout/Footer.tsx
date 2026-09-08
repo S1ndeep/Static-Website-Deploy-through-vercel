@@ -24,10 +24,10 @@ export default function Footer() {
               href={siteConfig.social.whatsapp}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-white text-[#1a1c1e] font-label-lg text-[13px] border border-[#eeeef0] hover:border-[#c4c6d4] hover:shadow-sm transition-all"
+              className="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-white text-[#1a1c1e] font-label-lg text-[13px] border border-[#eeeef0] hover:border-[#c4c6d4] hover:shadow-sm transition-all max-w-full"
             >
-              <span className="material-symbols-outlined text-[16px] text-[#25D366]">chat</span>
-              <span>WhatsApp Enquiry: +91 8790417789</span>
+              <span className="material-symbols-outlined text-[16px] text-[#25D366] shrink-0">chat</span>
+              <span className="truncate">WhatsApp Enquiry: +91 8790417789</span>
             </a>
           </div>
 
@@ -100,7 +100,7 @@ export default function Footer() {
               </li>
               <li className="flex items-center gap-2.5">
                 <span className="material-symbols-outlined text-[16px] text-[#003994] shrink-0">mail</span>
-                <span className="font-body-sm text-[13px] text-[#434652]">{siteConfig.contact.email}</span>
+                <span className="font-body-sm text-[13px] text-[#434652] break-all">{siteConfig.contact.email}</span>
               </li>
               <li className="flex items-start gap-2.5">
                 <span className="material-symbols-outlined text-[16px] text-[#003994] shrink-0 mt-0.5">schedule</span>
@@ -111,9 +111,9 @@ export default function Footer() {
         </div>
 
         {/* Bottom Strip */}
-        <div className="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 font-body-sm text-[12px] text-[#747684]">
+        <div className="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 font-body-sm text-[12px] text-[#747684] text-center sm:text-left">
           <p>© {new Date().getFullYear()} Sri Chanukya School, Pinnintipeta. 25+ Years of Cultivating Potential.</p>
-          <div className="flex items-center gap-4 font-label-md text-[10px] uppercase tracking-wider">
+          <div className="flex flex-wrap justify-center sm:justify-end items-center gap-2 sm:gap-4 font-label-md text-[10px] uppercase tracking-wider">
             <span>Andhra Pradesh State Board</span>
             <span>•</span>
             <span>Estd. 2000</span>

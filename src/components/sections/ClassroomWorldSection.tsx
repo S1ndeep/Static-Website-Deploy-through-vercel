@@ -91,7 +91,7 @@ export default function ClassroomWorldSection() {
   const [activeSpot, setActiveSpot] = useState<Hotspot>(hotspots[0]);
 
   return (
-    <section className="py-20 sm:py-28 bg-white border-b border-[#eeeef0] overflow-hidden">
+    <section className="py-14 sm:py-28 bg-white border-b border-[#eeeef0] overflow-hidden w-full">
       <Container size="default">
         <SectionHeading
           eyebrow="AN INTEGRATED ECOSYSTEM"
@@ -100,14 +100,14 @@ export default function ClassroomWorldSection() {
         />
 
         {/* Zone Pills */}
-        <div className="flex items-center justify-center gap-1.5 flex-wrap mb-10">
+        <div className="flex items-center justify-start sm:justify-center gap-1.5 overflow-x-auto sm:flex-wrap mb-6 sm:mb-10 pb-2 sm:pb-0 max-w-full">
           {hotspots.map((spot) => {
             const isSelected = activeSpot.id === spot.id;
             return (
               <button
                 key={spot.id}
                 onClick={() => setActiveSpot(spot)}
-                className={`flex items-center gap-1.5 px-3 py-1.5 rounded-xl font-label-lg text-[12px] transition-all duration-200 border cursor-pointer ${
+                className={`flex items-center gap-1.5 px-3 py-1.5 rounded-xl font-label-lg text-[12px] transition-all duration-200 border cursor-pointer shrink-0 ${
                   isSelected
                     ? "bg-[#2451b2] text-white border-[#2451b2] shadow-sm"
                     : "bg-[#f3f3f6] text-[#434652] border-[#eeeef0] hover:border-[#c4c6d4] hover:text-[#1a1c1e]"
@@ -120,9 +120,9 @@ export default function ClassroomWorldSection() {
           })}
         </div>
 
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-8 items-center">
           {/* Visual Stage */}
-          <div className="lg:col-span-7 relative aspect-[16/11] rounded-xl overflow-hidden shadow-[0_4px_24px_-4px_rgba(30,32,34,0.12)] border border-[#eeeef0] bg-[#eeeef0]">
+          <div className="lg:col-span-7 relative aspect-[4/3] sm:aspect-[16/11] rounded-xl overflow-hidden shadow-[0_4px_24px_-4px_rgba(30,32,34,0.12)] border border-[#eeeef0] bg-[#eeeef0]">
             <Image
               src={activeSpot.photo}
               alt={activeSpot.name}
@@ -168,7 +168,7 @@ export default function ClassroomWorldSection() {
                 animate={{ opacity: 1, x: 0 }}
                 exit={{ opacity: 0, x: -16 }}
                 transition={{ duration: 0.3 }}
-                className="space-y-5 bg-[#f9f9fc] p-7 rounded-xl border border-[#eeeef0] shadow-[0_1px_4px_rgba(30,32,34,0.04)]"
+                className="space-y-4 sm:space-y-5 bg-[#f9f9fc] p-5 sm:p-7 rounded-xl border border-[#eeeef0] shadow-[0_1px_4px_rgba(30,32,34,0.04)]"
               >
                 <div className="flex items-center justify-between border-b border-[#eeeef0] pb-3">
                   <span className="font-label-md text-[11px] font-semibold uppercase tracking-wider text-[#003994]">

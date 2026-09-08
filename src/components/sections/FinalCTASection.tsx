@@ -6,18 +6,18 @@ import Image from "next/image";
 
 export default function FinalCTASection() {
   return (
-    <section className="py-20 sm:py-28 bg-[#003994] text-white relative overflow-hidden">
+    <section className="py-14 sm:py-28 bg-[#003994] text-white relative overflow-hidden w-full">
       {/* Ambient glow layers */}
-      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[700px] h-[500px] bg-[#2451b2]/40 rounded-full blur-[100px] pointer-events-none" />
-      <div className="absolute top-0 right-0 w-72 h-72 bg-[#dae2ff]/15 rounded-full blur-[80px] pointer-events-none" />
+      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[320px] sm:w-[700px] h-[300px] sm:h-[500px] bg-[#2451b2]/40 rounded-full blur-[80px] sm:blur-[100px] pointer-events-none" />
+      <div className="absolute top-0 right-0 w-48 sm:w-72 h-48 sm:h-72 bg-[#dae2ff]/15 rounded-full blur-[60px] sm:blur-[80px] pointer-events-none" />
 
       {/* Subtle grid */}
       <div className="absolute inset-0 opacity-[0.04] pointer-events-none bg-[radial-gradient(#ffffff_1px,transparent_1px)] [background-size:24px_24px]" />
 
-      <Container size="default" className="relative z-10 text-center">
-        <div className="max-w-4xl mx-auto space-y-8">
+      <Container size="default" className="relative z-10 text-center px-4 sm:px-6">
+        <div className="max-w-4xl mx-auto space-y-6 sm:space-y-8">
           {/* School Crest Badge */}
-          <div className="w-16 h-16 rounded-2xl bg-[#002766] border border-[#f59e0b]/50 shadow-[0_8px_24px_rgba(0,0,0,0.3)] p-2 mx-auto flex items-center justify-center">
+          <div className="w-14 sm:w-16 h-14 sm:h-16 rounded-2xl bg-[#002766] border border-[#f59e0b]/50 shadow-[0_8px_24px_rgba(0,0,0,0.3)] p-2 mx-auto flex items-center justify-center">
             <Image
               src="/logo-mark.svg"
               alt="Sri Chanukya School Emblem"
@@ -27,34 +27,34 @@ export default function FinalCTASection() {
             />
           </div>
 
-          <div className="inline-flex items-center gap-3 justify-center">
-            <span className="h-px w-8 bg-[#b2c5ff]/60" />
-            <span className="font-label-md text-[11px] font-semibold uppercase tracking-[0.08em] text-[#b2c5ff]">
+          <div className="inline-flex items-center gap-2.5 sm:gap-3 justify-center">
+            <span className="h-px w-6 sm:w-8 bg-[#b2c5ff]/60" />
+            <span className="font-label-md text-[10px] sm:text-[11px] font-semibold uppercase tracking-[0.08em] text-[#b2c5ff]">
               25+ Years of Purpose · Estd. 2000
             </span>
-            <span className="h-px w-8 bg-[#b2c5ff]/60" />
+            <span className="h-px w-6 sm:w-8 bg-[#b2c5ff]/60" />
           </div>
 
-          <h2 className="font-serif text-4xl sm:text-6xl lg:text-7xl text-white leading-[1.1] tracking-tight">
+          <h2 className="font-serif text-3xl sm:text-6xl lg:text-7xl text-white leading-[1.15] tracking-tight">
             Small steps today. <br />
             <span className="italic text-[#dae2ff]">A brighter future tomorrow.</span>
           </h2>
 
-          <p className="font-body-lg text-[16px] text-[#b2c5ff]/90 max-w-2xl mx-auto leading-relaxed">
+          <p className="font-body-lg text-[14px] sm:text-[16px] text-[#b2c5ff]/90 max-w-2xl mx-auto leading-relaxed">
             Give your child the lifelong advantage of strong foundational literacy, scientific curiosity, moral character, and joyful discovery at Sri Chanukya School, Pinnintipeta.
           </p>
 
-          <div className="flex flex-wrap items-center justify-center gap-3 pt-4">
+          <div className="flex flex-col sm:flex-row items-center justify-center gap-3 pt-3 sm:pt-4 w-full sm:w-auto">
             <Link
               href="/about"
-              className="flex items-center gap-2 px-5 py-3 rounded-xl bg-white/15 text-white hover:bg-white/25 transition-all font-label-lg text-[13px] backdrop-blur-sm border border-white/20"
+              className="w-full sm:w-auto flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-white/15 text-white hover:bg-white/25 transition-all font-label-lg text-[13px] backdrop-blur-sm border border-white/20"
             >
               <span className="material-symbols-outlined text-[16px]">explore</span>
               <span>Explore Sri Chanukya</span>
             </Link>
             <Link
               href="/admissions"
-              className="flex items-center gap-2 px-5 py-3 rounded-xl bg-white text-[#003994] hover:bg-[#dae2ff] transition-all font-label-lg text-[13px] shadow-[0_4px_12px_rgba(0,0,0,0.15)]"
+              className="w-full sm:w-auto flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-white text-[#003994] hover:bg-[#dae2ff] transition-all font-label-lg text-[13px] shadow-[0_4px_12px_rgba(0,0,0,0.15)]"
             >
               <span className="material-symbols-outlined text-[16px]">assignment_ind</span>
               <span>Admissions Enquiry</span>

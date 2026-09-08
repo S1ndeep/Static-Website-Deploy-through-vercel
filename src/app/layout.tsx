@@ -109,12 +109,12 @@ export default function RootLayout({
         <Sidebar />
 
         {/* Page Content offset by sidebar */}
-        <div className="flex-1 flex flex-col min-w-0 content-offset">
+        <div className="flex-1 flex flex-col min-w-0 content-offset w-full overflow-x-hidden">
           {/* Sticky Top Header */}
           <TopHeader />
 
           {/* Main Content Area */}
-          <main id="main-content" className="flex-1 pt-16">
+          <main id="main-content" className="flex-1 pt-16 w-full overflow-x-hidden">
             {children}
           </main>
 

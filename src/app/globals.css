@@ -252,7 +252,13 @@ body {
 }
 
 .content-offset {
-  padding-left: 256px;
+  padding-left: 0;
+}
+
+@media (min-width: 1024px) {
+  .content-offset {
+    padding-left: 256px;
+  }
 }
 
 /* ─── Skip to Content Link ───────────────────────────────────── */

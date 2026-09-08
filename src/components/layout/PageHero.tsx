@@ -35,7 +35,7 @@ export default function PageHero({
   }
 
   return (
-    <section className="relative pt-36 pb-16 sm:pt-44 sm:pb-24 bg-[#FAF8F5] text-[#0A1628] border-b border-[#E8E0D2] overflow-hidden">
+    <section className="relative pt-24 pb-12 sm:pt-36 sm:pb-20 bg-[#FAF8F5] text-[#0A1628] border-b border-[#E8E0D2] overflow-hidden">
       {/* Subtle architectural background grid */}
       <div
         className="absolute inset-0 opacity-[0.025] pointer-events-none"
@@ -48,13 +48,13 @@ export default function PageHero({
 
       <Container size="default" className="relative z-10">
         {/* Breadcrumbs */}
-        <nav aria-label="Breadcrumb" className="mb-6 flex items-center gap-2 text-[11px] font-semibold tracking-[0.2em] uppercase text-[#768090]">
+        <nav aria-label="Breadcrumb" className="mb-4 sm:mb-6 flex flex-wrap items-center gap-1.5 sm:gap-2 text-[10px] sm:text-[11px] font-semibold tracking-[0.15em] sm:tracking-[0.2em] uppercase text-[#768090]">
           <Link href="/" className="hover:text-[#0A1628] transition-colors">
             Home
           </Link>
           {breadcrumbs.map((crumb, idx) => (
-            <span key={idx} className="flex items-center gap-2">
-              <ChevronRight className="w-3 h-3 text-[#A8B2C0]" />
+            <span key={idx} className="flex items-center gap-1.5 sm:gap-2">
+              <ChevronRight className="w-3 h-3 text-[#A8B2C0] shrink-0" />
               {crumb.href ? (
                 <Link href={crumb.href} className="hover:text-[#0A1628] transition-colors">
                   {crumb.label}
@@ -68,16 +68,16 @@ export default function PageHero({
 
         {/* Eyebrow */}
         {eyebrow && (
-          <div className="flex items-center gap-3 mb-4">
-            <span className="text-[11px] font-bold uppercase tracking-[0.25em] text-[#AD7E28]">
+          <div className="flex items-center gap-3 mb-3 sm:mb-4">
+            <span className="text-[10px] sm:text-[11px] font-bold uppercase tracking-[0.2em] sm:tracking-[0.25em] text-[#AD7E28]">
               {eyebrow}
             </span>
-            <span className="h-px w-8 bg-[#AD7E28]/40" />
+            <span className="h-px w-6 sm:w-8 bg-[#AD7E28]/40" />
           </div>
         )}
 
         {/* Title */}
-        <h1 className="text-4xl sm:text-5xl lg:text-6xl font-serif font-normal text-[#0A1628] max-w-4xl leading-[1.12] tracking-tight">
+        <h1 className="text-3xl sm:text-5xl lg:text-6xl font-serif font-normal text-[#0A1628] max-w-4xl leading-[1.15] sm:leading-[1.12] tracking-tight break-words">
           {renderedTitle}
         </h1>
 

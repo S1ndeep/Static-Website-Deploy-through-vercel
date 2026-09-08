@@ -48,7 +48,7 @@ const stories: StudentStory[] = [
 
 export default function StudentStoriesSection() {
   return (
-    <section className="py-20 sm:py-28 bg-[#f9f9fc] border-b border-[#eeeef0] overflow-hidden">
+    <section className="py-14 sm:py-28 bg-[#f9f9fc] border-b border-[#eeeef0] overflow-hidden w-full">
       <Container size="default">
         <SectionHeading
           eyebrow="VOICES OF DISCOVERY"
@@ -82,10 +82,10 @@ export default function StudentStoriesSection() {
                   </div>
                 </div>
 
-                <div className="p-5 sm:p-7 space-y-3.5 flex-1 flex flex-col justify-between">
+                <div className="p-4 sm:p-7 space-y-3 sm:space-y-3.5 flex-1 flex flex-col justify-between">
                   <div className="space-y-1.5">
                     <span className="font-label-md text-[10px] uppercase tracking-wider text-[#747684] block">{story.focus}</span>
-                    <h3 className="font-serif text-2xl text-[#1a1c1e]">{story.name}</h3>
+                    <h3 className="font-serif text-xl sm:text-2xl text-[#1a1c1e]">{story.name}</h3>
                     <div className="flex items-start gap-1.5">
                       <span className="material-symbols-outlined text-[#003994] text-[14px] mt-0.5">star</span>
                       <p className="font-label-lg text-[12px] text-[#003994] leading-snug">{story.achievement}</p>

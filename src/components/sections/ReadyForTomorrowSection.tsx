@@ -41,47 +41,47 @@ const pillars = [
 
 export default function ReadyForTomorrowSection() {
   return (
-    <section className="py-20 sm:py-28 bg-[#f9f9fc] border-b border-[#eeeef0] overflow-hidden">
+    <section className="py-14 sm:py-28 bg-[#f9f9fc] border-b border-[#eeeef0] overflow-hidden w-full">
       <Container size="default">
-        <div className="max-w-3xl mb-12">
-          <div className="flex items-center gap-2.5 mb-3">
-            <span className="font-label-md text-[11px] font-semibold uppercase tracking-[0.08em] text-[#003994]">
+        <div className="max-w-3xl mb-8 sm:mb-12">
+          <div className="flex items-center gap-2.5 mb-2 sm:mb-3">
+            <span className="font-label-md text-[10px] sm:text-[11px] font-semibold uppercase tracking-[0.08em] text-[#003994]">
               Holistic Future Vision
             </span>
             <span className="h-px w-8 bg-[#003994]/25" />
           </div>
-          <h2 className="font-serif text-4xl sm:text-5xl text-[#1a1c1e] leading-[1.1] mb-5">
+          <h2 className="font-serif text-3xl sm:text-5xl text-[#1a1c1e] leading-[1.1] mb-4 sm:mb-5">
             Ready for{" "}
             <span className="italic text-[#003994]">Tomorrow.</span>
           </h2>
-          <p className="font-serif text-xl text-[#434652] leading-snug italic mb-4">
+          <p className="font-serif text-lg sm:text-xl text-[#434652] leading-snug italic mb-3 sm:mb-4">
             &ldquo;Technology changes. Curiosity, character, and the ability to learn never go out of date.&rdquo;
           </p>
-          <p className="font-body-lg text-[15px] text-[#434652] leading-relaxed">
+          <p className="font-body-lg text-[14px] sm:text-[15px] text-[#434652] leading-relaxed">
             At Sri Chanukya School, we teach children to think deeply, experiment courageously, write with poise, and harness computational tools to solve real problems for their communities.
           </p>
         </div>
 
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center mb-12">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-8 lg:gap-12 items-center mb-8 sm:mb-12">
           {/* Photo duo */}
-          <div className="lg:col-span-6 grid grid-cols-2 gap-4">
-            <div className="relative aspect-[3/4] rounded-xl overflow-hidden shadow-[0_4px_20px_-4px_rgba(30,32,34,0.12)] border border-[#eeeef0] bg-[#eeeef0] mt-6">
+          <div className="lg:col-span-6 grid grid-cols-2 gap-3 sm:gap-4">
+            <div className="relative aspect-[3/4] rounded-xl overflow-hidden shadow-[0_4px_20px_-4px_rgba(30,32,34,0.12)] border border-[#eeeef0] bg-[#eeeef0] mt-3 sm:mt-6">
               <Image src="/images/campus/technology.jpg" alt="Robotics lab" fill sizes="(max-width: 768px) 50vw, 25vw" className="object-cover hover:scale-105 transition-transform duration-700" />
-              <div className="absolute bottom-3 left-3 bg-white/90 backdrop-blur-sm px-2.5 py-1 rounded-lg shadow-sm">
-                <span className="font-code-sm text-[10px] text-[#1a1c1e]">Coding & Robotics</span>
+              <div className="absolute bottom-2 sm:bottom-3 left-2 sm:left-3 bg-white/90 backdrop-blur-sm px-2 sm:px-2.5 py-1 rounded-lg shadow-sm">
+                <span className="font-code-sm text-[9px] sm:text-[10px] text-[#1a1c1e]">Coding & Robotics</span>
               </div>
             </div>
-            <div className="relative aspect-[3/4] rounded-xl overflow-hidden shadow-[0_4px_20px_-4px_rgba(30,32,34,0.12)] border border-[#eeeef0] bg-[#eeeef0] -mt-6">
+            <div className="relative aspect-[3/4] rounded-xl overflow-hidden shadow-[0_4px_20px_-4px_rgba(30,32,34,0.12)] border border-[#eeeef0] bg-[#eeeef0] -mt-3 sm:-mt-6">
               <Image src="/images/campus/library.jpg" alt="Library" fill sizes="(max-width: 768px) 50vw, 25vw" className="object-cover hover:scale-105 transition-transform duration-700" />
-              <div className="absolute bottom-3 left-3 bg-white/90 backdrop-blur-sm px-2.5 py-1 rounded-lg shadow-sm">
-                <span className="font-code-sm text-[10px] text-[#1a1c1e]">Literature & Books</span>
+              <div className="absolute bottom-2 sm:bottom-3 left-2 sm:left-3 bg-white/90 backdrop-blur-sm px-2 sm:px-2.5 py-1 rounded-lg shadow-sm">
+                <span className="font-code-sm text-[9px] sm:text-[10px] text-[#1a1c1e]">Literature & Books</span>
               </div>
             </div>
           </div>
 
           {/* Philosophy card */}
           <div className="lg:col-span-6">
-            <div className="bg-white p-7 sm:p-9 rounded-xl border border-[#eeeef0] shadow-[0_1px_4px_rgba(30,32,34,0.05)] space-y-4 border-l-4 border-l-[#003994]">
+            <div className="bg-white p-5 sm:p-9 rounded-xl border border-[#eeeef0] shadow-[0_1px_4px_rgba(30,32,34,0.05)] space-y-3 sm:space-y-4 border-l-4 border-l-[#003994]">
               <span className="font-code-sm text-[10px] uppercase tracking-wider text-[#747684] block">
                 The Chanukya Balanced Paradigm
               </span>

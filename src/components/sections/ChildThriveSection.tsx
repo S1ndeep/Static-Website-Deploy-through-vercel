@@ -64,7 +64,7 @@ export default function ChildThriveSection() {
   const active = thrivePillars[activeIndex];
 
   return (
-    <section className="py-20 sm:py-28 bg-[#f9f9fc] border-b border-[#eeeef0] overflow-hidden">
+    <section className="py-14 sm:py-28 bg-[#f9f9fc] border-b border-[#eeeef0] overflow-hidden w-full">
       <Container size="default">
         <SectionHeading
           eyebrow="FOUNDATIONS OF CHILDHOOD"
@@ -73,12 +73,12 @@ export default function ChildThriveSection() {
         />
 
         {/* Tab Navigation */}
-        <div className="flex items-center gap-1 border-b border-[#eeeef0] pb-0 mb-10 overflow-x-auto">
+        <div className="flex items-center gap-1 border-b border-[#eeeef0] pb-0 mb-8 sm:mb-10 overflow-x-auto max-w-full">
           {thrivePillars.map((item, idx) => (
             <button
               key={item.key}
               onClick={() => setActiveIndex(idx)}
-              className={`flex items-center gap-1.5 px-4 py-2.5 font-label-lg text-[13px] transition-all duration-200 border-b-2 -mb-px whitespace-nowrap cursor-pointer ${
+              className={`flex items-center gap-1.5 px-3 sm:px-4 py-2 sm:py-2.5 font-label-lg text-[12px] sm:text-[13px] transition-all duration-200 border-b-2 -mb-px whitespace-nowrap cursor-pointer shrink-0 ${
                 activeIndex === idx
                   ? "border-[#003994] text-[#003994] font-semibold"
                   : "border-transparent text-[#434652] hover:text-[#1a1c1e] hover:border-[#c4c6d4]"
@@ -97,30 +97,30 @@ export default function ChildThriveSection() {
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -12 }}
             transition={{ duration: 0.3 }}
-            className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center"
+            className="grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-8 lg:gap-12 items-center"
           >
             {/* Story Panel */}
-            <div className="lg:col-span-5 space-y-5">
-              <div className="inline-flex items-center justify-center w-12 h-12 rounded-xl bg-[#dae2ff]/60 text-[#003994]">
-                <span className="material-symbols-outlined text-[24px]">{active.icon}</span>
+            <div className="lg:col-span-5 space-y-4 sm:space-y-5">
+              <div className="inline-flex items-center justify-center w-10 sm:w-12 h-10 sm:h-12 rounded-xl bg-[#dae2ff]/60 text-[#003994]">
+                <span className="material-symbols-outlined text-[20px] sm:text-[24px]">{active.icon}</span>
               </div>
 
               <div>
                 <span className="font-code-sm text-[11px] text-[#747684] block mb-1">{active.number} / 05</span>
-                <h3 className="font-serif text-3xl sm:text-4xl text-[#1a1c1e] leading-tight">
+                <h3 className="font-serif text-2xl sm:text-4xl text-[#1a1c1e] leading-snug sm:leading-tight">
                   &ldquo;{active.quote}&rdquo;
                 </h3>
               </div>
 
-              <p className="font-body-lg text-[15px] text-[#434652] leading-relaxed">
+              <p className="font-body-lg text-[14px] sm:text-[15px] text-[#434652] leading-relaxed">
                 {active.description}
               </p>
 
-              <div className="pt-4 border-t border-[#eeeef0] flex items-center justify-between">
-                <span className="font-label-md text-[11px] uppercase tracking-wider text-[#747684]">
+              <div className="pt-3 sm:pt-4 border-t border-[#eeeef0] flex items-center justify-between">
+                <span className="font-label-md text-[10px] sm:text-[11px] uppercase tracking-wider text-[#747684]">
                   Sri Chanukya School Culture
                 </span>
-                <span className="font-label-md text-[11px] font-semibold text-[#003994] uppercase tracking-wider">
+                <span className="font-label-md text-[10px] sm:text-[11px] font-semibold text-[#003994] uppercase tracking-wider">
                   25+ Years
                 </span>
               </div>
@@ -128,7 +128,7 @@ export default function ChildThriveSection() {
 
             {/* Image */}
             <div className="lg:col-span-7">
-              <div className="relative aspect-[16/10] w-full rounded-xl overflow-hidden shadow-[0_4px_24px_-4px_rgba(30,32,34,0.12)] border border-[#eeeef0] bg-[#eeeef0]">
+              <div className="relative aspect-[4/3] sm:aspect-[16/10] w-full rounded-xl overflow-hidden shadow-[0_4px_24px_-4px_rgba(30,32,34,0.12)] border border-[#eeeef0] bg-[#eeeef0]">
                 <Image
                   src={active.image}
                   alt={active.word}

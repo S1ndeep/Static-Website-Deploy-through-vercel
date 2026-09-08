@@ -73,24 +73,24 @@ export default function DayJourneySection() {
   const current = dayStages[activeIdx];
 
   return (
-    <section className="py-20 sm:py-28 bg-[#f9f9fc] border-b border-[#eeeef0] overflow-hidden">
+    <section className="py-14 sm:py-28 bg-[#f9f9fc] border-b border-[#eeeef0] overflow-hidden w-full">
       <Container size="default">
         <SectionHeading
-          eyebrow="AN IMMERSIVE TIMELINE"
+          eyebrow="A LIVING CHRONICLE"
           title="A Day at Sri Chanukya"
           subtitle="Education is not a static schedule — it is an unfolding rhythm of wonder, discipline, experiments, and friendship from sunrise to sunset."
         />
 
         {/* Stage Timeline Navigation */}
-        <div className="relative mb-8">
-          <div className="flex items-center gap-1 overflow-x-auto pb-3 border-b border-[#eeeef0]">
+        <div className="relative mb-6 sm:mb-8">
+          <div className="flex items-center gap-1 overflow-x-auto pb-3 border-b border-[#eeeef0] max-w-full">
             {dayStages.map((stage, idx) => {
               const isSelected = activeIdx === idx;
               return (
                 <button
                   key={stage.title}
                   onClick={() => setActiveIdx(idx)}
-                  className={`flex flex-col items-start min-w-[110px] p-3 rounded-xl text-left transition-all duration-200 cursor-pointer border ${
+                  className={`flex flex-col items-start min-w-[105px] sm:min-w-[110px] p-2.5 sm:p-3 rounded-xl text-left transition-all duration-200 cursor-pointer border shrink-0 ${
                     isSelected
                       ? "bg-white border-[#eeeef0] shadow-[0_1px_4px_rgba(30,32,34,0.06)] border-b-2 border-b-[#003994]"
                       : "border-transparent opacity-60 hover:opacity-100 hover:bg-[#f3f3f6]"
@@ -104,7 +104,7 @@ export default function DayJourneySection() {
                       {stage.time}
                     </span>
                   </div>
-                  <span className={`font-label-lg text-[13px] ${isSelected ? "text-[#003994] font-semibold" : "text-[#434652]"}`}>
+                  <span className={`font-label-lg text-[12px] sm:text-[13px] ${isSelected ? "text-[#003994] font-semibold" : "text-[#434652]"}`}>
                     {stage.title}
                   </span>
                 </button>
@@ -121,10 +121,10 @@ export default function DayJourneySection() {
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -16 }}
             transition={{ duration: 0.35 }}
-            className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center bg-white rounded-xl p-6 sm:p-10 border border-[#eeeef0] shadow-[0_2px_12px_-2px_rgba(30,32,34,0.06)]"
+            className="grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-8 items-center bg-white rounded-xl p-5 sm:p-10 border border-[#eeeef0] shadow-[0_2px_12px_-2px_rgba(30,32,34,0.06)]"
           >
             {/* Left Panel */}
-            <div className="lg:col-span-5 space-y-5">
+            <div className="lg:col-span-5 space-y-4 sm:space-y-5">
               <div className="flex items-center gap-3">
                 <div className="w-10 h-10 rounded-xl bg-[#dae2ff]/60 text-[#003994] flex items-center justify-center shadow-sm">
                   <span className="material-symbols-outlined text-[20px]">{dayIcons[current.title]}</span>
@@ -139,15 +139,16 @@ export default function DayJourneySection() {
                 </div>
               </div>
 
-              <h3 className="font-serif text-3xl sm:text-4xl text-[#1a1c1e] tracking-tight">
-                {current.title}
-              </h3>
+              <div>
+                <h3 className="font-serif text-2xl sm:text-4xl text-[#1a1c1e] tracking-tight">
+                  {current.title}
+                </h3>
+                <p className="font-serif text-base sm:text-lg text-[#434652] leading-snug italic mt-1">
+                  &ldquo;{current.sentence}&rdquo;
+                </p>
+              </div>
 
-              <p className="font-serif text-lg text-[#434652] leading-snug italic">
-                &ldquo;{current.sentence}&rdquo;
-              </p>
-
-              <p className="font-body-md text-[14px] text-[#434652] leading-relaxed">
+              <p className="font-body-md text-[13px] sm:text-[14px] text-[#434652] leading-relaxed">
                 {current.detail}
               </p>
 

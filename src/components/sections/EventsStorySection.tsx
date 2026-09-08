@@ -43,7 +43,7 @@ const upcomingEvents = [
 
 export default function EventsStorySection() {
   return (
-    <section className="py-20 sm:py-28 bg-white border-b border-[#eeeef0] overflow-hidden">
+    <section className="py-14 sm:py-28 bg-white border-b border-[#eeeef0] overflow-hidden w-full">
       <Container size="default">
         <SectionHeading
           eyebrow="COMMUNITY & CELEBRATION"
@@ -51,7 +51,7 @@ export default function EventsStorySection() {
           subtitle="From patriotic assemblies to vibrant science symposiums, school life at Sri Chanukya is punctuated by events that foster fellowship and pride."
         />
 
-        <div className="grid grid-cols-1 lg:grid-cols-3 gap-5">
+        <div className="grid grid-cols-1 lg:grid-cols-3 gap-4 sm:gap-5">
           {upcomingEvents.map((evt) => (
             <div key={evt.title} className="bg-[#f9f9fc] rounded-xl overflow-hidden border border-[#eeeef0] hover:border-[#c4c6d4] hover:shadow-[0_4px_20px_-4px_rgba(30,32,34,0.10)] transition-all duration-200 flex flex-col group">
               <div className="relative aspect-[16/10] w-full bg-[#eeeef0] overflow-hidden">
@@ -65,13 +65,13 @@ export default function EventsStorySection() {
                 </div>
               </div>
 
-              <div className="p-5 sm:p-6 space-y-3 flex-1 flex flex-col justify-between">
+              <div className="p-4 sm:p-6 space-y-3 flex-1 flex flex-col justify-between">
                 <div className="space-y-2">
                   <div className="flex items-center gap-1.5 font-code-sm text-[11px] text-[#747684]">
                     <span className="material-symbols-outlined text-[14px]">calendar_today</span>
                     <span>{evt.month} {evt.day}, {evt.year}</span>
                   </div>
-                  <h3 className="font-serif text-xl sm:text-2xl text-[#1a1c1e] leading-snug group-hover:text-[#003994] transition-colors">
+                  <h3 className="font-serif text-lg sm:text-2xl text-[#1a1c1e] leading-snug group-hover:text-[#003994] transition-colors">
                     {evt.title}
                   </h3>
                   <p className="font-body-md text-[13px] text-[#434652] leading-relaxed">{evt.description}</p>

@@ -46,12 +46,12 @@ export default function Sidebar() {
 
       {/* Sidebar */}
       <aside
-        className={`fixed left-0 top-0 h-full w-64 bg-[#f3f3f6] z-[56] flex flex-col justify-between py-4 shadow-[1px_0_8px_rgba(0,0,0,0.04)] border-r border-[#eeeef0] transition-transform duration-300 ease-in-out ${
+        className={`fixed left-0 top-0 h-full w-64 bg-[#f3f3f6] z-[56] flex flex-col justify-between py-4 shadow-[1px_0_8px_rgba(0,0,0,0.04)] border-r border-[#eeeef0] transition-transform duration-300 ease-in-out overflow-y-auto max-h-screen ${
           mobileOpen ? "translate-x-0" : "-translate-x-full lg:translate-x-0"
         }`}
       >
         {/* Top: Brand + Search + Nav */}
-        <div className="flex flex-col gap-3 px-4">
+        <div className="flex flex-col gap-3 px-4 pt-10 lg:pt-0">
           {/* Brand */}
           <div className="py-1">
             <SchoolLogo variant="compact" />

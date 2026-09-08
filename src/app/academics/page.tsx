@@ -93,7 +93,7 @@ export default function AcademicsPage() {
       />
 
       {/* Overview Pillars */}
-      <section className="py-24 sm:py-32 bg-[#FAF8F5] border-b border-[#EAE3D6]">
+      <section className="py-14 sm:py-28 bg-[#FAF8F5] border-b border-[#EAE3D6]">
         <Container size="default">
           <SectionHeading
             eyebrow="CORE PILLARS"
@@ -101,18 +101,18 @@ export default function AcademicsPage() {
             subtitle="We reject rote memorization. Education at Sri Chanukya builds conceptual clarity and independent reasoning."
           />
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 sm:gap-6">
             {academicFeatures.map((feat) => {
               const Icon = feat.icon;
               return (
                 <div
                   key={feat.title}
-                  className="bg-white p-8 rounded-2xl border border-[#EAE3D6] space-y-4 shadow-sm hover:border-[#C99A3E] transition-all"
+                  className="bg-white p-5 sm:p-7 rounded-2xl border border-[#EAE3D6] space-y-3 sm:space-y-4 shadow-sm hover:border-[#C99A3E] transition-all"
                 >
                   <div className="w-10 h-10 rounded-full bg-[#FAF8F5] border border-[#EAE3D6] flex items-center justify-center text-[#0A1628]">
                     <Icon className="w-5 h-5 text-[#C99A3E]" />
                   </div>
-                  <h3 className="font-serif text-xl text-[#0A1628] leading-snug">
+                  <h3 className="font-serif text-lg sm:text-xl text-[#0A1628] leading-snug">
                     {feat.title}
                   </h3>
                   <p className="text-xs sm:text-sm text-[#525B6A] leading-relaxed font-light">
@@ -126,7 +126,7 @@ export default function AcademicsPage() {
       </section>
 
       {/* Academic Stages */}
-      <section className="py-24 sm:py-32 bg-[#FDFBF7] border-b border-[#EAE3D6]">
+      <section className="py-14 sm:py-28 bg-[#FDFBF7] border-b border-[#EAE3D6]">
         <Container size="default">
           <SectionHeading
             eyebrow="PEDAGOGICAL PROGRESSION"
@@ -134,14 +134,14 @@ export default function AcademicsPage() {
             subtitle="Thoughtfully staged to accompany a child from joyful first words in playschool to state-topping triumph in Class 10."
           />
 
-          <div className="space-y-12 max-w-5xl mx-auto">
+          <div className="space-y-6 sm:space-y-10 max-w-5xl mx-auto">
             {academicStages.map((stage) => (
               <div
                 key={stage.title}
-                className="bg-white rounded-2xl border border-[#EAE3D6] p-8 sm:p-12 hover:border-[#C99A3E] transition-all duration-300 grid grid-cols-1 md:grid-cols-12 gap-8 items-center shadow-sm"
+                className="bg-white rounded-2xl border border-[#EAE3D6] p-5 sm:p-8 lg:p-12 hover:border-[#C99A3E] transition-all duration-300 grid grid-cols-1 md:grid-cols-12 gap-6 sm:gap-8 items-center shadow-sm"
               >
                 <div className="md:col-span-7 space-y-4">
-                  <div className="flex items-center gap-3">
+                  <div className="flex flex-wrap items-center gap-2 sm:gap-3">
                     <span className="text-[10px] font-mono uppercase tracking-widest text-[#C99A3E] font-bold">
                       {stage.stage}
                     </span>
@@ -162,7 +162,7 @@ export default function AcademicsPage() {
                     <h4 className="text-xs uppercase font-mono tracking-wider text-[#0A1628] font-bold mb-3">
                       Key Focus Areas:
                     </h4>
-                    <ul className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-xs sm:text-sm text-[#525B6A]">
+                    <ul className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs sm:text-sm text-[#525B6A]">
                       {stage.highlights.map((item, hIdx) => (
                         <li key={hIdx} className="flex items-start gap-2">
                           <CheckCircle2 className="w-4 h-4 text-[#C99A3E] shrink-0 mt-0.5" />
@@ -191,23 +191,23 @@ export default function AcademicsPage() {
       </section>
 
       {/* Call to action */}
-      <section className="py-24 bg-[#0A1628] text-white text-center">
-        <Container size="default" className="max-w-3xl space-y-6">
+      <section className="py-14 sm:py-24 bg-[#0A1628] text-white text-center">
+        <Container size="default" className="max-w-3xl space-y-5 sm:space-y-6">
           <span className="text-xs font-mono uppercase tracking-widest text-[#C99A3E] block">
             ADMISSIONS OPEN • 2026–27
           </span>
-          <h2 className="text-3xl sm:text-5xl font-serif font-normal text-[#FDFBF7]">
+          <h2 className="text-2xl sm:text-4xl lg:text-5xl font-serif font-normal text-[#FDFBF7]">
             Empower Your Child&apos;s Academic Journey
           </h2>
-          <p className="text-slate-300 text-base leading-relaxed font-light">
+          <p className="text-slate-300 text-sm sm:text-base leading-relaxed font-light">
             Enquire today about class admissions, scholarship assessments, and our dedicated bus transportation network.
           </p>
-          <div className="pt-4 flex justify-center gap-4">
+          <div className="pt-2 sm:pt-4 flex justify-center">
             <Button
               href="/admissions"
               variant="primary"
               size="lg"
-              className="bg-[#C99A3E] text-[#0A1628] hover:bg-[#D4A74E]"
+              className="w-full sm:w-auto bg-[#C99A3E] text-[#0A1628] hover:bg-[#D4A74E] justify-center text-center"
             >
               ENQUIRE FOR ADMISSION
             </Button>

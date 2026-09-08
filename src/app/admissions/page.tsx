@@ -98,38 +98,38 @@ export default function AdmissionsPage() {
       />
 
       {/* Main Grid: Form + Process */}
-      <section className="py-24 sm:py-32 bg-[#FAF8F5] border-b border-[#EAE3D6]">
+      <section className="py-14 sm:py-28 bg-[#FAF8F5] border-b border-[#EAE3D6]">
         <Container size="default">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
             {/* Left Col: Process & Documents (7 Cols) */}
-            <div className="lg:col-span-7 space-y-12">
+            <div className="lg:col-span-7 space-y-8 sm:space-y-12">
               <div>
-                <span className="text-[11px] font-bold uppercase tracking-[0.25em] text-[#C99A3E] block mb-3">
+                <span className="text-[10px] sm:text-[11px] font-bold uppercase tracking-[0.2em] sm:tracking-[0.25em] text-[#C99A3E] block mb-2 sm:mb-3">
                   CLEAR & TRANSPARENT
                 </span>
-                <h2 className="text-3xl sm:text-4xl font-serif text-[#0A1628] leading-tight mb-4">
+                <h2 className="text-2xl sm:text-4xl font-serif text-[#0A1628] leading-tight mb-3 sm:mb-4">
                   4-Step Admission Pathway
                 </h2>
-                <p className="text-[#525B6A] text-sm sm:text-base leading-relaxed font-light">
+                <p className="text-[#525B6A] text-xs sm:text-sm lg:text-base leading-relaxed font-light">
                   We have structured our admission process to be straightforward, respectful, and supportive for prospective families.
                 </p>
               </div>
 
               {/* Steps List */}
-              <div className="space-y-6">
+              <div className="space-y-4 sm:space-y-6">
                 {admissionSteps.map((s) => (
                   <div
                     key={s.step}
-                    className="flex gap-6 p-6 sm:p-8 rounded-2xl bg-white border border-[#EAE3D6] hover:border-[#C99A3E] transition-all shadow-sm"
+                    className="flex gap-4 sm:gap-6 p-5 sm:p-7 rounded-2xl bg-white border border-[#EAE3D6] hover:border-[#C99A3E] transition-all shadow-sm items-start"
                   >
-                    <div className="shrink-0 w-12 h-12 rounded-full bg-[#FAF8F5] border border-[#EAE3D6] text-[#0A1628] flex items-center justify-center font-serif font-bold text-lg text-[#C99A3E]">
+                    <div className="shrink-0 w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-[#FAF8F5] border border-[#EAE3D6] text-[#0A1628] flex items-center justify-center font-serif font-bold text-base sm:text-lg text-[#C99A3E]">
                       {s.step}
                     </div>
-                    <div className="space-y-2">
-                      <h3 className="font-serif text-xl text-[#0A1628]">
+                    <div className="space-y-1.5 sm:space-y-2">
+                      <h3 className="font-serif text-lg sm:text-xl text-[#0A1628]">
                         {s.title}
                       </h3>
-                      <p className="text-sm text-[#525B6A] leading-relaxed font-light">
+                      <p className="text-xs sm:text-sm text-[#525B6A] leading-relaxed font-light">
                         {s.desc}
                       </p>
                     </div>
@@ -138,16 +138,16 @@ export default function AdmissionsPage() {
               </div>
 
               {/* Required Documents */}
-              <div className="p-8 sm:p-10 rounded-2xl bg-white border border-[#EAE3D6] space-y-6 shadow-sm">
-                <span className="text-[11px] font-mono tracking-widest uppercase text-[#C99A3E] font-bold block">
+              <div className="p-5 sm:p-8 lg:p-10 rounded-2xl bg-white border border-[#EAE3D6] space-y-4 sm:space-y-6 shadow-sm">
+                <span className="text-[10px] sm:text-[11px] font-mono tracking-widest uppercase text-[#C99A3E] font-bold block">
                   CHECKLIST
                 </span>
-                <h3 className="font-serif text-2xl text-[#0A1628]">
+                <h3 className="font-serif text-xl sm:text-2xl text-[#0A1628]">
                   Required Documents for Registration
                 </h3>
-                <ul className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs sm:text-sm text-[#525B6A]">
+                <ul className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 sm:gap-3 text-xs sm:text-sm text-[#525B6A]">
                   {documents.map((doc, idx) => (
-                    <li key={idx} className="flex items-start gap-2.5">
+                    <li key={idx} className="flex items-start gap-2 sm:gap-2.5">
                       <CheckCircle2 className="w-4 h-4 text-[#C99A3E] shrink-0 mt-0.5" />
                       <span>{doc}</span>
                     </li>
@@ -158,27 +158,27 @@ export default function AdmissionsPage() {
 
             {/* Right Col: Admissions Enquiry Form (5 Cols) */}
             <div className="lg:col-span-5">
-              <div className="bg-white p-8 sm:p-10 rounded-2xl border-2 border-[#E4D9C8] shadow-lg space-y-6 sticky top-28">
+              <div className="bg-white p-5 sm:p-8 lg:p-10 rounded-2xl border-2 border-[#E4D9C8] shadow-lg space-y-5 sm:space-y-6 lg:sticky lg:top-28">
                 <div>
                   <span className="text-[10px] font-mono uppercase tracking-widest text-[#C99A3E] font-bold block mb-1">
                     START AN ENQUIRY
                   </span>
-                  <h3 className="font-serif text-2xl text-[#0A1628]">
+                  <h3 className="font-serif text-xl sm:text-2xl text-[#0A1628]">
                     Online Admission Desk
                   </h3>
-                  <p className="text-xs sm:text-sm text-[#525B6A] mt-2 font-light">
+                  <p className="text-xs sm:text-sm text-[#525B6A] mt-1.5 sm:mt-2 font-light">
                     Submit your details below and our admissions counsellor will connect with you promptly.
                   </p>
                 </div>
 
                 <EnquiryForm type="admission" />
 
-                <div className="pt-6 border-t border-[#EAE3D6] space-y-3 text-xs text-[#525B6A]">
+                <div className="pt-5 sm:pt-6 border-t border-[#EAE3D6] space-y-2.5 sm:space-y-3 text-xs text-[#525B6A]">
                   <a
                     href="tel:+918919596497"
                     className="flex items-center gap-2 hover:text-[#C99A3E] transition-colors"
                   >
-                    <Phone className="w-3.5 h-3.5 text-[#C99A3E]" />
+                    <Phone className="w-3.5 h-3.5 text-[#C99A3E] shrink-0" />
                     <span className="font-semibold">+91 8919596497 (Admissions Desk)</span>
                   </a>
                   <a
@@ -187,11 +187,11 @@ export default function AdmissionsPage() {
                     rel="noopener noreferrer"
                     className="flex items-center gap-2 hover:text-[#C99A3E] transition-colors"
                   >
-                    <MessageCircle className="w-3.5 h-3.5 text-[#25D366]" />
+                    <MessageCircle className="w-3.5 h-3.5 text-[#25D366] shrink-0" />
                     <span>WhatsApp: +91 8790417789</span>
                   </a>
                   <div className="flex items-center gap-2 text-[#7C8797]">
-                    <Clock className="w-3.5 h-3.5 text-[#C99A3E]" />
+                    <Clock className="w-3.5 h-3.5 text-[#C99A3E] shrink-0" />
                     <span>Monday – Saturday: 8:30 AM – 4:30 PM</span>
                   </div>
                 </div>
@@ -202,7 +202,7 @@ export default function AdmissionsPage() {
       </section>
 
       {/* FAQ Section */}
-      <section id="faq" className="py-24 sm:py-32 bg-[#FDFBF7] border-b border-[#EAE3D6]">
+      <section id="faq" className="py-14 sm:py-28 bg-[#FDFBF7] border-b border-[#EAE3D6]">
         <Container size="narrow">
           <SectionHeading
             eyebrow="CLARITY FOR PARENTS"

@@ -32,7 +32,7 @@ const parentVoices = [
 
 export default function ParentCommunitySection() {
   return (
-    <section className="py-20 sm:py-28 bg-white border-b border-[#eeeef0] overflow-hidden">
+    <section className="py-14 sm:py-28 bg-white border-b border-[#eeeef0] overflow-hidden w-full">
       <Container size="default">
         <SectionHeading
           eyebrow="COMMUNITY TRUST"
@@ -41,16 +41,16 @@ export default function ParentCommunitySection() {
         />
 
         {/* Parent Testimonials */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-5 mb-10">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-4 sm:gap-5 mb-8 sm:mb-10">
           {parentVoices.map((voice) => (
-            <div key={voice.parent} className="bg-[#f9f9fc] p-6 sm:p-7 rounded-xl border border-[#eeeef0] hover:border-[#c4c6d4] hover:shadow-[0_2px_12px_-2px_rgba(30,32,34,0.07)] transition-all duration-200 flex flex-col justify-between border-l-4 border-l-[#003994]">
-              <div className="space-y-3">
+            <div key={voice.parent} className="bg-[#f9f9fc] p-5 sm:p-7 rounded-xl border border-[#eeeef0] hover:border-[#c4c6d4] hover:shadow-[0_2px_12px_-2px_rgba(30,32,34,0.07)] transition-all duration-200 flex flex-col justify-between border-l-4 border-l-[#003994]">
+              <div className="space-y-2.5 sm:space-y-3">
                 <span className="font-label-md text-[10px] uppercase tracking-wider text-[#747684] block">{voice.theme}</span>
-                <blockquote className="font-serif italic text-[14px] sm:text-[15px] text-[#434652] leading-relaxed">
+                <blockquote className="font-serif italic text-[13px] sm:text-[15px] text-[#434652] leading-relaxed">
                   &ldquo;{voice.reflection}&rdquo;
                 </blockquote>
               </div>
-              <div className="pt-4 mt-4 border-t border-[#eeeef0] flex items-center gap-3">
+              <div className="pt-3 sm:pt-4 mt-3 sm:mt-4 border-t border-[#eeeef0] flex items-center gap-3">
                 <div className="w-9 h-9 rounded-full bg-[#003994] flex items-center justify-center shrink-0">
                   <span className="font-label-lg text-[12px] text-white font-semibold">{voice.initials}</span>
                 </div>
@@ -65,7 +65,7 @@ export default function ParentCommunitySection() {
         </div>
 
         {/* Transport Panel */}
-        <div className="bg-[#f3f3f6] border border-[#eeeef0] rounded-xl p-7 sm:p-10 grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+        <div className="bg-[#f3f3f6] border border-[#eeeef0] rounded-xl p-5 sm:p-10 grid grid-cols-1 lg:grid-cols-12 gap-5 sm:gap-6 items-center">
           <div className="lg:col-span-8 space-y-3">
             <div className="flex items-center gap-2 text-[#003994]">
               <span className="material-symbols-outlined text-[20px]">directions_bus</span>

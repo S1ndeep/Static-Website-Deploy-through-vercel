@@ -160,39 +160,39 @@ export default function HeroSection() {
   };
 
   return (
-    <section className="min-h-screen bg-[#f9f9fc] px-6 pb-16">
+    <section className="min-h-screen bg-[#f9f9fc] px-4 sm:px-6 pb-16 overflow-hidden w-full">
       {/* Ambient glow */}
-      <div className="absolute top-20 right-1/4 w-96 h-96 bg-[#dae2ff]/30 rounded-full blur-3xl pointer-events-none -z-10" />
+      <div className="absolute top-20 right-1/4 w-72 sm:w-96 h-72 sm:h-96 bg-[#dae2ff]/30 rounded-full blur-3xl pointer-events-none -z-10" />
 
-      <div className="max-w-[1440px] mx-auto">
+      <div className="max-w-[1440px] mx-auto w-full">
         {/* 1. Warm Greeting Header */}
-        <section className="flex flex-col md:flex-row md:items-end justify-between gap-6 py-10">
+        <section className="flex flex-col md:flex-row md:items-end justify-between gap-5 py-6 sm:py-10">
           <div className="flex flex-col gap-1.5">
-            <div className="flex items-center gap-2 text-[#434652]">
+            <div className="flex items-center gap-2 text-[#434652] flex-wrap">
               <span className="font-label-md text-[11px] uppercase tracking-[0.08em] font-semibold text-[#904d00]">
                 Scholar Workspace
               </span>
               <span className="w-1 h-1 rounded-full bg-[#c4c6d4]"></span>
               <span className="font-code-sm text-[11px]">Academic Year 2025–26</span>
             </div>
-            <h1 className="font-serif text-[clamp(2rem,5vw,3rem)] text-[#1a1c1e] tracking-tight leading-tight">
+            <h1 className="font-serif text-[clamp(1.75rem,5vw,3rem)] text-[#1a1c1e] tracking-tight leading-tight">
               {getGreeting()},{" "}
               <span className="italic text-[#003994]">Welcome</span>{" "}
               <span className="inline-block">👋</span>
             </h1>
-            <p className="font-serif italic text-[15px] text-[#434652] max-w-xl">
+            <p className="font-serif italic text-[14px] sm:text-[15px] text-[#434652] max-w-xl">
               Explore Sri Chanukya School — 25+ years of excellence in Pinnintipeta. Discover academics, campus life, and admissions.
             </p>
           </div>
 
           {/* Status Pill */}
-          <div className="flex items-center gap-3 bg-white px-4 py-2.5 rounded-xl shadow-[0_1px_4px_rgba(30,32,34,0.06)] border border-[#eeeef0] self-start md:self-auto">
+          <div className="flex flex-wrap items-center gap-2 sm:gap-3 bg-white px-3 sm:px-4 py-2 sm:py-2.5 rounded-xl shadow-[0_1px_4px_rgba(30,32,34,0.06)] border border-[#eeeef0] self-start md:self-auto max-w-full">
             <div className="flex items-center gap-1.5 text-[#003994]">
               <span className="relative flex h-2 w-2">
                 <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#003994] opacity-75"></span>
                 <span className="relative inline-flex rounded-full h-2 w-2 bg-[#003994]"></span>
               </span>
-              <span className="font-label-md text-[11px] font-semibold text-[#003994] uppercase tracking-wider">
+              <span className="font-label-md text-[10px] sm:text-[11px] font-semibold text-[#003994] uppercase tracking-wider">
                 Admissions Open
               </span>
             </div>
@@ -202,15 +202,15 @@ export default function HeroSection() {
               <span id="live-clock">{time}</span>
             </div>
             <span className="w-px h-3.5 bg-[#e2e2e5]"></span>
-            <span className="font-label-md text-[11px] px-2 py-0.5 bg-[#eeeef0] text-[#1a1c1e] rounded">
+            <span className="font-label-md text-[10px] sm:text-[11px] px-2 py-0.5 bg-[#eeeef0] text-[#1a1c1e] rounded">
               Estd. 2000
             </span>
           </div>
         </section>
 
         {/* 2. Document Drop / Quick Intro Banner */}
-        <section className="w-full mb-12">
-          <div className="relative group cursor-pointer rounded-xl bg-white p-8 shadow-[0_1px_4px_rgba(30,32,34,0.05)] border border-[#eeeef0] hover:shadow-[0_4px_20px_-4px_rgba(30,32,34,0.10)] transition-all duration-300 overflow-hidden">
+        <section className="w-full mb-8 sm:mb-12">
+          <div className="relative group rounded-xl bg-white p-5 sm:p-8 shadow-[0_1px_4px_rgba(30,32,34,0.05)] border border-[#eeeef0] hover:shadow-[0_4px_20px_-4px_rgba(30,32,34,0.10)] transition-all duration-300 overflow-hidden">
             <div className="absolute inset-0 opacity-[0.025] pointer-events-none bg-[radial-gradient(#1a1c1e_1px,transparent_1px)] [background-size:16px_16px]"></div>
             <div className="relative z-10 flex flex-col md:flex-row items-center justify-between gap-6">
               <div className="flex flex-col sm:flex-row items-center sm:items-start gap-5 text-center sm:text-left">
@@ -276,7 +276,7 @@ export default function HeroSection() {
               <Link
                 key={i}
                 href={action.href}
-                className={`group relative flex flex-col p-4 rounded-xl shadow-[0_1px_3px_rgba(30,32,34,0.04)] hover:shadow-[0_4px_12px_-2px_rgba(30,32,34,0.08)] hover:-translate-y-0.5 transition-all text-left overflow-hidden border ${
+                className={`group relative flex flex-col p-3 sm:p-4 rounded-xl shadow-[0_1px_3px_rgba(30,32,34,0.04)] hover:shadow-[0_4px_12px_-2px_rgba(30,32,34,0.08)] hover:-translate-y-0.5 transition-all text-left overflow-hidden border ${
                   action.featured
                     ? "bg-[#2451b2] border-[#2451b2]"
                     : "bg-white border-[#eeeef0]"
