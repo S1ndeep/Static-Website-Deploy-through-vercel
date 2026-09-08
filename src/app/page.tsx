@@ -1,69 +1,66 @@
-import Image from "next/image";
+import HeroSection from "@/components/sections/HeroSection";
+import EmotionalStatement from "@/components/sections/EmotionalStatement";
+import ChildThriveSection from "@/components/sections/ChildThriveSection";
+import MoreThanSchoolSection from "@/components/sections/MoreThanSchoolSection";
+import DayJourneySection from "@/components/sections/DayJourneySection";
+import ClassroomWorldSection from "@/components/sections/ClassroomWorldSection";
+import ReadyForTomorrowSection from "@/components/sections/ReadyForTomorrowSection";
+import CampusExperienceSection from "@/components/sections/CampusExperienceSection";
+import StudentStoriesSection from "@/components/sections/StudentStoriesSection";
+import EditorialAchievementsSection from "@/components/sections/EditorialAchievementsSection";
+import EventsStorySection from "@/components/sections/EventsStorySection";
+import LeadershipSection from "@/components/sections/LeadershipSection";
+import ParentCommunitySection from "@/components/sections/ParentCommunitySection";
+import AdmissionsJourneySection from "@/components/sections/AdmissionsJourneySection";
+import FinalCTASection from "@/components/sections/FinalCTASection";
 
-export default function Home() {
+export default function HomePage() {
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert h-5 w-[100px]"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the{" "}
-            <code className="rounded bg-black/[.06] px-1.5 py-0.5 font-mono text-[0.9em] dark:bg-white/[.08]">
-              page.tsx
-            </code>{" "}
-            file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
-        </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert h-[14px] w-4"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={14}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
-      </main>
-    </div>
+    <>
+      {/* 01. Editorial Hero */}
+      <HeroSection />
+
+      {/* 02. The Emotional Hook */}
+      <EmotionalStatement />
+
+      {/* 03. What Makes a Child Thrive? */}
+      <ChildThriveSection />
+
+      {/* 04. More Than a School */}
+      <MoreThanSchoolSection />
+
+      {/* 05. A Day at Sri Chanukya */}
+      <DayJourneySection />
+
+      {/* 06. The Classroom Becomes a World */}
+      <ClassroomWorldSection />
+
+      {/* 07. Ready for Tomorrow (Balanced Future Vision) */}
+      <ReadyForTomorrowSection />
+
+      {/* 08. Campus Experience ("Explore Their World") */}
+      <CampusExperienceSection />
+
+      {/* 09. Student Stories ("Every Child Has a Story") */}
+      <StudentStoriesSection />
+
+      {/* 10. Editorial Achievements Archive (593/600 State Record) */}
+      <EditorialAchievementsSection />
+
+      {/* 11. Events Story Calendar */}
+      <EventsStorySection />
+
+      {/* 12. Leadership & Founders' Message */}
+      <LeadershipSection />
+
+      {/* 13. Why Parents Choose Sri Chanukya & Transport */}
+      <ParentCommunitySection />
+
+      {/* 14. Admissions Journey ("Where Should Their Journey Begin?") */}
+      <AdmissionsJourneySection />
+
+      {/* 15. Dramatic Final CTA */}
+      <FinalCTASection />
+    </>
   );
 }

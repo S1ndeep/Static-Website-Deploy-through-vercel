@@ -1,36 +1,90 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Sri Chanukya School — Official Website
 
-## Getting Started
+> Modern, premium, production-ready web application for **Sri Chanukya School, Pinnintipeta**.
 
-First, run the development server:
+Domain: [https://www.srichanukyaschool.com](https://www.srichanukyaschool.com)
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+---
+
+## 🌟 Tech Stack
+
+- **Framework**: [Next.js 16 (App Router)](https://nextjs.org/)
+- **UI Library**: [React 19](https://react.dev/)
+- **Styling**: [Tailwind CSS v4](https://tailwindcss.com/)
+- **Animation**: [Framer Motion](https://www.framer.com/motion/)
+- **Icons**: [Lucide React](https://lucide.dev/)
+- **Language**: [TypeScript](https://www.typescriptlang.org/)
+- **Typography**: Google Font Plus Jakarta Sans
+
+---
+
+## 📁 Project Architecture
+
+```
+website/
+├── src/
+│   ├── app/                    # Next.js App Router
+│   │   ├── layout.tsx          # Root Layout (Nav, Footer, SEO)
+│   │   ├── page.tsx            # Full 14-section Homepage
+│   │   ├── globals.css         # Design system tokens & animations
+│   │   ├── sitemap.ts          # Automated sitemap generator
+│   │   ├── robots.ts           # Search crawler directives
+│   │   ├── not-found.tsx       # Custom 404 page
+│   │   ├── about/page.tsx      # School story, vision, mission, values
+│   │   ├── academics/page.tsx  # Academic levels & teaching approach
+│   │   ├── campus/page.tsx     # Facilities showcase & visit info
+│   │   ├── activities/page.tsx # Co-curriculars, sports, clubs
+│   │   ├── student-life/page.tsx # Daily student life & community
+│   │   ├── achievements/page.tsx # Honors & merit rolls
+│   │   ├── events/page.tsx     # School calendar & annual functions
+│   │   ├── admissions/page.tsx # 4-step process, documents & FAQ
+│   │   └── contact/page.tsx    # Campus address, phones & enquiry form
+│   ├── components/
+│   │   ├── layout/             # Navbar, Footer, PageHero
+│   │   ├── sections/           # Modular homepage sections (A to M + Wow)
+│   │   └── ui/                 # Button, Card, Badge, Modal, Accordion, etc.
+│   ├── data/
+│   │   └── site.ts             # ⭐ Centralized school content configuration
+│   └── lib/
+│       ├── cn.ts               # Classname helper
+│       ├── animations.ts       # Shared Framer Motion presets
+│       └── services.ts         # Form submission stubs
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+---
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 🛠️ How to Update Content & Information
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+All school details are stored in **`src/data/site.ts`**. You do not need to hunt through components to change text:
 
-## Learn More
+1. **School Phone & Email**: Edit `contact.phone` and `contact.email`.
+2. **Campus Address**: Edit `contact.address`.
+3. **Principal's Message**: Edit `principal.name` and `principal.message`.
+4. **Achievements & Counters**: Add numbers to `achievements.counters` array.
+5. **Real School Photographs**: Drop images in `public/images/` and update paths in `site.ts`.
 
-To learn more about Next.js, take a look at the following resources:
+---
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 🚀 Running Locally
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+```bash
+# Install dependencies
+npm install
 
-## Deploy on Vercel
+# Start development server
+npm run dev
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+# Open in browser: http://localhost:3000
+```
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+---
+
+## 🏗️ Production Build
+
+```bash
+# Build the production bundle
+npm run build
+
+# Start production server
+npm run start
+```

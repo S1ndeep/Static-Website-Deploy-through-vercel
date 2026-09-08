@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="100%" height="100%">
+  <defs>
+    <linearGradient id="favShield" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#003994" />
+      <stop offset="100%" stop-color="#001a4d" />
+    </linearGradient>
+    <linearGradient id="favGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fbbf24" />
+      <stop offset="100%" stop-color="#d97706" />
+    </linearGradient>
+  </defs>
+
+  <!-- Crest Base -->
+  <path
+    d="M 32 4 C 48 4 60 9 60 9 C 60 36 52 54 32 62 C 12 54 4 36 4 9 C 4 9 16 4 32 4 Z"
+    fill="url(#favGold)"
+  />
+  <path
+    d="M 32 7 C 46 7 57 11 57 11 C 57 34 50 51 32 58 C 14 51 7 34 7 11 C 7 11 18 7 32 7 Z"
+    fill="url(#favShield)"
+  />
+
+  <!-- Top Star -->
+  <polygon points="32,12 33.5,15.5 37,17 33.5,18.5 32,22 30.5,18.5 27,17 30.5,15.5" fill="#fbbf24" />
+
+  <!-- Torch Flame -->
+  <path d="M 32 21 C 36 25 36 29 32 32 C 28 29 28 25 32 21 Z" fill="#fbbf24" />
+  <circle cx="32" cy="28" r="1.5" fill="#ffffff" />
+
+  <!-- Open Book of Knowledge -->
+  <path
+    d="M 32 35 C 38 31 46 31 51 34 L 51 44 C 46 41 38 41 32 45 C 26 41 18 41 13 44 L 13 34 C 18 31 26 31 32 35 Z"
+    fill="#ffffff"
+  />
+  <path d="M 32 35 L 32 45" stroke="#003994" stroke-width="1.8" stroke-linecap="round" />
+  <path d="M 13 44 C 18 41 26 41 32 45 C 38 41 46 41 51 44" fill="none" stroke="url(#favGold)" stroke-width="1.5" />
+
+  <!-- Estd 2000 Badge -->
+  <rect x="18" y="47" width="28" height="7" rx="2" fill="url(#favGold)" />
+  <text x="32" y="52.5" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="5" font-weight="900" fill="#001a4d" letter-spacing="0.5px">2000</text>
+</svg>
