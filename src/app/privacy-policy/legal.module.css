@@ -1,0 +1,57 @@
+.page {
+  min-height: 75vh;
+  padding: clamp(7rem, 13vw, 10rem) 1.25rem 5rem;
+  background: #10151e;
+  color: #e3eaf4;
+}
+.document {
+  width: min(100%, 48rem);
+  margin: 0 auto;
+  overflow-wrap: anywhere;
+  line-height: 1.68;
+}
+.document h1 {
+  margin: 0 0 .75rem;
+  color: #f7f9fc;
+  font-size: clamp(2.35rem, 7.5vw, 4rem);
+  letter-spacing: -.055em;
+  line-height: 1.06;
+}
+.document h2 {
+  margin: 0 0 .5rem;
+  color: #f4d294;
+  font-size: clamp(1.3rem, 3.5vw, 1.65rem);
+  font-weight: 660;
+  line-height: 1.3;
+}
+.document p, .document ul, .document ol, .document address {
+  margin: 0 0 .85rem;
+}
+.document address { font-style: normal; }
+.document ul, .document ol { padding-inline-start: 1.3rem; }
+.document ul { list-style: disc; }
+.document ol { list-style: decimal; }
+.document li + li { margin-top: .3rem; }
+.document a {
+  color: #b6d6ff;
+  text-decoration: underline;
+  text-underline-offset: .19em;
+}
+.document a:hover { color: #fff0c8; }
+.meta { color: #c4cfdf; font-size: .92rem; }
+.contents {
+  margin: 1.75rem 0 2.5rem;
+  padding: clamp(1rem, 3vw, 1.7rem);
+  background: #182231;
+  border: 1px solid #40526b;
+  border-radius: .6rem;
+}
+.contents ol {
+  margin-bottom: 0;
+  display: grid;
+  gap: .15rem 2rem;
+}
+.document section { margin-block: 2rem; scroll-margin-top: 6.5rem; }
+@media (min-width: 620px) {
+  .contents ol { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}

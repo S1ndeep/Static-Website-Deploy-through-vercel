@@ -1,106 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 68" width="100%" height="100%">
-  <defs>
-    <linearGradient id="fullShieldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#003994" />
-      <stop offset="50%" stop-color="#002766" />
-      <stop offset="100%" stop-color="#00163d" />
-    </linearGradient>
-    <linearGradient id="fullGoldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#fbbf24" />
-      <stop offset="50%" stop-color="#f59e0b" />
-      <stop offset="100%" stop-color="#d97706" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 370 96" role="img" aria-labelledby="title">
+  <title id="title">Sri Chanukya School</title>
+  <g transform="translate(6 7) scale(.85)"><defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#fff0ca"/>
+      <stop offset=".49" stop-color="#ecc485"/>
+      <stop offset="1" stop-color="#c69559"/>
     </linearGradient>
   </defs>
-
-  <!-- Left: Crest (Scales down 56x56) -->
-  <g transform="translate(4, 6)">
-    <!-- Laurel Wreath -->
-    <g fill="none" stroke="url(#fullGoldGrad)" stroke-width="1.5" stroke-linecap="round" opacity="0.85">
-      <path d="M 8 38 C 4 30 5 18 11 12" />
-      <path d="M 48 38 C 52 30 51 18 45 12" />
-    </g>
-
-    <!-- Outer Shield -->
-    <path
-      d="M 28 4 C 38 4 46 7 46 7 C 46 25 41 40 28 49 C 15 40 10 25 10 7 C 10 7 18 4 28 4 Z"
-      fill="url(#fullGoldGrad)"
-    />
-    <!-- Inner Shield -->
-    <path
-      d="M 28 6 C 36 6 43 9 43 9 C 43 24 39 37 28 45 C 17 37 13 24 13 9 C 13 9 20 6 28 6 Z"
-      fill="url(#fullShieldGrad)"
-    />
-
-    <!-- Star -->
-    <polygon points="28,11 29,13 31,14 29,15 28,17 27,15 25,14 27,13" fill="#fbbf24" />
-
-    <!-- Flame / Torch -->
-    <path d="M 28 17 C 31 20 31 23 28 26 C 25 23 25 20 28 17 Z" fill="#fbbf24" />
-    <circle cx="28" cy="23" r="1.2" fill="#ffffff" />
-
-    <!-- Open Book -->
-    <path
-      d="M 28 28 C 33 25 38 25 41 27 L 41 35 C 38 33 33 33 28 36 C 23 33 18 33 15 35 L 15 27 C 18 25 23 25 28 28 Z"
-      fill="#ffffff"
-    />
-    <path d="M 28 28 L 28 36" stroke="#003994" stroke-width="1.2" stroke-linecap="round" />
-
-    <!-- Estd Ribbon -->
-    <rect x="16" y="42" width="24" height="6.5" rx="1.5" fill="url(#fullGoldGrad)" />
-    <text x="28" y="46.8" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="4.2" font-weight="900" fill="#001849" letter-spacing="0.5px">2000</text>
+  <circle cx="48" cy="48" r="46" fill="#101725" stroke="#dfb87c" stroke-width="3"/>
+  <circle cx="48" cy="48" r="40.5" fill="none" stroke="#d2a46d" stroke-opacity=".38"/>
+  <g fill="url(#gold)">
+    <path d="M39 44c-8 6-16 4-21-2 1 12 14 15 24 9z"/>
+    <path d="M23 73c3-5 9-8 15-10 4-2 6-6 6-12-2 0-4-2-5-4-5-3-8-8-8-14 0-11 8-19 19-19 10 0 17 7 18 16 0 2 1 5 2 6l5 6c1 2 0 4-2 4h-4l-1 4 1 3-2 3c1 5-2 8-7 8-3 0-6-1-8-2l-1 4c7 3 14 7 18 13a39 39 0 0 1-46-6z"/>
   </g>
-
-  <!-- Right: Typography -->
-  <g transform="translate(68, 0)">
-    <!-- Main Name -->
-    <text
-      x="0"
-      y="28"
-      font-family="'Newsreader', 'Georgia', serif"
-      font-size="22"
-      font-weight="600"
-      letter-spacing="-0.3px"
-      fill="#1a1c1e"
-    >
-      Sri Chanukya
-    </text>
-
-    <!-- Word "School" with distinction -->
-    <text
-      x="136"
-      y="28"
-      font-family="'Newsreader', 'Georgia', serif"
-      font-size="22"
-      font-weight="400"
-      font-style="italic"
-      fill="#003994"
-    >
-      School
-    </text>
-
-    <!-- Subtitle & Location -->
-    <text
-      x="1"
-      y="44"
-      font-family="'Inter', -apple-system, sans-serif"
-      font-size="9.5"
-      font-weight="600"
-      letter-spacing="1.2px"
-      fill="#904d00"
-    >
-      PINNINTIPETA · ANDHRA PRADESH
-    </text>
-
-    <!-- Excellence Tagline -->
-    <text
-      x="1"
-      y="57"
-      font-family="'JetBrains Mono', monospace"
-      font-size="8.5"
-      font-weight="400"
-      fill="#747684"
-    >
-      Estd. 2000 · 25+ Years of Educational Excellence
-    </text>
+  <g fill="none" stroke="#432c25" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M48 42c-4-3-8 0-7 4 0 3 3 5 5 6" stroke-width="1.8"/>
+    <path d="M57 37q4-2 8 0m-6 3 4 .5m-1 12 4 .4" stroke-width="1.75"/>
+    <path d="M64 29l.5 4" stroke-width="1.75"/>
+    <path d="M40 65c2 6 7 12 14 17m-22-13c3 6 7 10 12 14" stroke-width="2.2"/>
   </g>
+  <circle cx="45.2" cy="52.7" r="2.1" fill="#663f2a"/>
+</g>
+  <text x="100" y="46" fill="#ecedf0" font-family="Georgia, serif" font-size="29" font-weight="700">Sri Chanukya School</text>
+  <text x="101" y="68" fill="#ecc485" font-family="Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="2">PINNINTIPETA &#183; EST. 2000</text>
 </svg>

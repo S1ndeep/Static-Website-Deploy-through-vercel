@@ -1,0 +1,152 @@
+{
+  "routes": [
+    "/",
+    "/about",
+    "/academics",
+    "/campus",
+    "/activities",
+    "/student-life",
+    "/achievements",
+    "/events",
+    "/admissions",
+    "/contact",
+    "/privacy-policy",
+    "/delete-account",
+    "/community-guidelines"
+  ],
+  "widths": [
+    320,
+    360,
+    390,
+    430,
+    768,
+    1024,
+    1280,
+    1440,
+    1920
+  ],
+  "browsers": [
+    "Chrome",
+    "Edge",
+    "Firefox",
+    "WebKit (iPhone emulation)"
+  ],
+  "scenes": {
+    "desktop": {
+      "mode": "live",
+      "quality": "standard",
+      "width": 1324,
+      "height": 828,
+      "drawCalls": 168,
+      "webgl2": true,
+      "chapters": [
+        "arrival",
+        "campus",
+        "gate",
+        "legacy",
+        "academics",
+        "technology",
+        "stages",
+        "achievement",
+        "life",
+        "leadership",
+        "transport",
+        "visit"
+      ]
+    },
+    "mobile": {
+      "mode": "live",
+      "quality": "low",
+      "width": 288,
+      "height": 491,
+      "drawCalls": 156,
+      "webgl2": true,
+      "chapters": [
+        "arrival",
+        "campus",
+        "gate",
+        "legacy",
+        "academics",
+        "technology",
+        "stages",
+        "achievement",
+        "life",
+        "leadership",
+        "transport",
+        "visit"
+      ]
+    },
+    "landscape": {
+      "mode": "live",
+      "quality": "reduced",
+      "width": 489,
+      "height": 226,
+      "drawCalls": 156,
+      "webgl2": true
+    },
+    "fallback": {
+      "mode": "still",
+      "webgl2": false,
+      "posters": [
+        "/images/visual-upgrade/arrival-portrait.webp",
+        "/images/visual-upgrade/campus-portrait.webp",
+        "/images/visual-upgrade/gate-portrait.webp",
+        "/images/visual-upgrade/legacy-portrait.webp",
+        "/images/visual-upgrade/academics-portrait.webp",
+        "/images/visual-upgrade/technology-portrait.webp",
+        "/images/visual-upgrade/stages-portrait.webp",
+        "/images/visual-upgrade/achievement-portrait.webp",
+        "/images/visual-upgrade/life-portrait.webp",
+        "/images/visual-upgrade/leadership-portrait.webp",
+        "/images/visual-upgrade/transport-portrait.webp",
+        "/images/visual-upgrade/visit-portrait.webp"
+      ]
+    },
+    "iphoneWebKit": {
+      "mode": "live",
+      "quality": "standard",
+      "width": 390,
+      "height": 664,
+      "drawCalls": 165,
+      "webgl2": true
+    }
+  },
+  "accessibility": {
+    "/": [],
+    "/about": [],
+    "/academics": [],
+    "/campus": [],
+    "/activities": [],
+    "/student-life": [],
+    "/achievements": [],
+    "/events": [],
+    "/admissions": [],
+    "/contact": [],
+    "/privacy-policy": [],
+    "/delete-account": [],
+    "/community-guidelines": []
+  },
+  "metrics": {
+    "desktop": {
+      "lcp": 776,
+      "cls": 0.000944483627507716,
+      "observedLiveMs": 1447,
+      "observedDrawsPerSecond": 2.8,
+      "initialJsTransferBytes": 334911,
+      "posterTransferBytes": 42424
+    },
+    "throttledMobile": {
+      "lcp": 1948,
+      "cls": 0,
+      "observedLiveMs": 5531,
+      "observedDrawsPerSecond": 9.4,
+      "initialJsTransferBytes": 329560,
+      "posterTransferBytes": 18468
+    }
+  },
+  "functionality": [
+    "Automatic live canvas, animated gate and transport, chapter navigation, touch-operated mobile camera, Chanakya branding, educational object focus and keyboard controls",
+    "Context loss recovery, 12 unique portrait fallback images on WebGL-disabled mobile, native chapter select",
+    "All campus landmarks, admissions visit intent and prepared WhatsApp and email links"
+  ]
+}

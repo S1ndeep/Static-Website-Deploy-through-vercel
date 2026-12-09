@@ -1,0 +1,102 @@
+{
+  "routes": [
+    "/",
+    "/about",
+    "/academics",
+    "/campus",
+    "/activities",
+    "/student-life",
+    "/achievements",
+    "/events",
+    "/admissions",
+    "/contact",
+    "/privacy-policy",
+    "/delete-account",
+    "/community-guidelines"
+  ],
+  "widths": [
+    320,
+    360,
+    390,
+    430,
+    768,
+    1024,
+    1280,
+    1440,
+    1920
+  ],
+  "browsers": [
+    "Chrome",
+    "Edge",
+    "Firefox",
+    "WebKit (iPhone emulation)"
+  ],
+  "live": {
+    "desktop": {
+      "mode": "live",
+      "profile": "standard",
+      "width": 1180,
+      "height": 738,
+      "drawCalls": 204,
+      "webgl2": true
+    },
+    "mobilePortrait": {
+      "mode": "live",
+      "profile": "standard",
+      "width": 405,
+      "height": 690,
+      "drawCalls": 197,
+      "webgl2": true
+    },
+    "mobileLandscape": {
+      "mode": "live",
+      "profile": "reduced",
+      "width": 692,
+      "height": 319,
+      "drawCalls": 204,
+      "webgl2": true
+    },
+    "fallback": {
+      "mode": "still",
+      "webgl2": false
+    }
+  },
+  "accessibility": {
+    "/": [],
+    "/about": [],
+    "/academics": [],
+    "/campus": [],
+    "/activities": [],
+    "/student-life": [],
+    "/achievements": [],
+    "/events": [],
+    "/admissions": [],
+    "/contact": [],
+    "/privacy-policy": [],
+    "/delete-account": [],
+    "/community-guidelines": []
+  },
+  "metrics": {
+    "desktop": {
+      "lcp": 632,
+      "cls": 0,
+      "medianAnimationFrameMs": 16.7,
+      "initialJsTransferBytes": 327837,
+      "posterTransferBytes": 116098,
+      "observedLiveMs": 1124
+    },
+    "throttledMobile": {
+      "lcp": 1540,
+      "cls": 0,
+      "medianAnimationFrameMs": 83.4,
+      "initialJsTransferBytes": 322491,
+      "posterTransferBytes": 92060,
+      "observedLiveMs": 5389
+    }
+  },
+  "interactions": [
+    "Automatic WebGL, connected scene changes, animated gate, motion control, keyboard navigation",
+    "Forced startup failure and WebGL context loss both return to the cinematic fallback",
+    "Academic objects, five campus landmarks, visit intent, WhatsApp draft and email draft"
+  ]
+}
