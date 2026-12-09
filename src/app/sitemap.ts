@@ -3,7 +3,6 @@ import { siteConfig } from "@/data/site";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = siteConfig.domain;
-  const currentDate = new Date();
 
   const routes = [
     "",
@@ -16,11 +15,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/events",
     "/admissions",
     "/contact",
+    "/privacy-policy",
+    "/delete-account",
+    "/community-guidelines",
   ];
 
   return routes.map((route) => ({
     url: `${baseUrl}${route}`,
-    lastModified: currentDate,
     changeFrequency: route === "" || route === "/admissions" ? "weekly" : "monthly",
     priority: route === "" ? 1.0 : route === "/admissions" ? 0.9 : 0.8,
   }));

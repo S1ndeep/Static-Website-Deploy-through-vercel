@@ -1,0 +1,74 @@
+{
+  "routes": [
+    "/",
+    "/about",
+    "/academics",
+    "/campus",
+    "/activities",
+    "/student-life",
+    "/achievements",
+    "/events",
+    "/admissions",
+    "/contact",
+    "/privacy-policy",
+    "/delete-account",
+    "/community-guidelines"
+  ],
+  "widths": [
+    320,
+    360,
+    390,
+    430,
+    768,
+    1024,
+    1280,
+    1440,
+    1920
+  ],
+  "engines": [
+    "Chrome",
+    "Edge",
+    "Firefox",
+    "WebKit (iPhone emulation)"
+  ],
+  "accessibility": {
+    "/": [],
+    "/about": [],
+    "/academics": [],
+    "/campus": [],
+    "/activities": [],
+    "/student-life": [],
+    "/achievements": [],
+    "/events": [],
+    "/admissions": [],
+    "/contact": [],
+    "/privacy-policy": [],
+    "/delete-account": [],
+    "/community-guidelines": [],
+    "/campus (3D controls)": []
+  },
+  "lab": {
+    "desktop": {
+      "lcp": 780,
+      "cls": 0,
+      "maxEventMs": null,
+      "heroTransferBytes": 207124,
+      "jsInitialBytes": 163039,
+      "lazy3DJsTransferBytes": 144887
+    },
+    "mobile-throttled": {
+      "lcp": 1752,
+      "cls": 0,
+      "maxEventMs": 112,
+      "heroTransferBytes": 34828,
+      "jsInitialBytes": 161940
+    }
+  },
+  "interactions": [
+    "Keyboard skip link, desktop dropdown with Escape, optional coastal opening, academic stages",
+    "3D load, rotation, zoom, reset, five landmarks, photo links and WebGL context-loss fallback",
+    "Android-emulated touch navigation and 3D controls, visit intent, enquiry delivery links and admissions FAQs",
+    "3D startup failure with readable photo landmarks",
+    "Motion-enabled gate passage and direct admissions contact without JavaScript"
+  ]
+}
